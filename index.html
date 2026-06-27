@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+    <head>
+       <meta>formulario simples</meta>
+        <style>
+            .quadrado {
+                background: linear-gradient(90deg, rgb(130, 235, 235),   
+                rgb(27, 230, 128));
+                height: 390px;
+                width: 250px;
+                align-items: center;
+                justify-content: center;
+                display: flex;
+                flex-direction: column;
+                border-radius: 10px;
+                font-family: Arial, Helvetica, sans-serif;
+                margin: 10px;
+                box-shadow: 0 0 17px black;
+            }
+            textarea {
+                height: 30px;
+                width: 135;
+                margin: 10px;
+                border-radius: 10px;
+            }
+            button {
+                border-radius: 10px;
+                height: 70px;
+                width: 150px;
+                border: 0;
+                background-color: aqua;
+                transition: 0.3s;
+                font-size: 18px;
+            }
+            body {
+                align-items: center;
+                justify-content: center;
+                display: flex;
+                height: 100vh;
+            }
+            button:active {
+                transform: scale(0.90);
+            }
+            p {
+                margin: 0;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="quadrado">
+            <h1>Formulario</h1>
+            <p>seu email</p>
+            <textarea></textarea>
+            <p>seu nome</p>
+            <textarea></textarea>
+            <p>sua senha</p>
+            <textarea></textarea>
+            <button>confirmar</button>
+        </div>
+    </body>
+</html>
